@@ -34,5 +34,4 @@ By coverage (policy Gini): C = BI 0.165, PD 0.246, COMP 0.393, COLL -0.050; incu
 ## Next (Step 4)
 Calibrate level by coverage and cap the high-premium tail; fall back to premium x scalar for COLL/COMP; refit the chosen model on train + validation; write `score.py` (reads the CSV, writes `row_id,prediction`, finite and non-negative, annual loss cost), a smoke test, and a score file for the training data.
 
-## AI-use log (additions)
-Claude wrote the code. Caught by reading the numbers: the first frequency x severity model had a deviance of 581 and A/E of 0.002 because its offset used premium in dollars instead of a relative rating factor, so I rebuilt it from a normalised premium relativity. I also stopped myself from picking alpha on validation: it is chosen by training deviance only.
+
