@@ -55,5 +55,3 @@ See `outputs/tables/field_decisions.csv`. Summary: **target** `ultimate_loss/exp
 - Will the holdout include `written_premium_per_year`?
 - A data dictionary for `vehicle_risk_scores`, `excess_driver_count`, and the meaning of the slices.
 
-## 10. AI-use log (for the final README)
-Claude drafted the exploration code; I verified the slice interpretation by inspecting raw rows and checking the age-gap/exposure link numerically, and corrected an early assumption (6-month terms) that the data contradicted.
