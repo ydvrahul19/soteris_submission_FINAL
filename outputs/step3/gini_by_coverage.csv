@@ -1,0 +1,10 @@
+,BI,PD,COMP,COLL
+0_incumbent_premium,0.149,0.235,0.383,0.021
+A_pc_tweedie,0.089,0.179,-0.068,-0.076
+B_pc_tweedie_prem_feature,0.135,0.214,0.185,-0.003
+C_pc_tweedie_prem_offset,0.165,0.246,0.393,-0.05
+H_pc_tweedie_prem_offset_plus_feature,0.155,0.244,0.406,-0.064
+D_pc_tweedie_prem_offset_slim_mono,0.15,0.249,0.209,0.01
+E_pc_tweedie_base_slim_mono,0.081,0.173,-0.278,-0.042
+F_pc_freqsev_prem_offset,0.148,0.241,-0.005,-0.034
+G_pc_freqsev_base,0.076,0.172,-0.213,-0.128

@@ -1,0 +1,41 @@
+A_pc_tweedie {'BI': (29.824, 21), 'PD': (28.723, 73), 'COMP': (21.968, 22), 'COLL': (49.674, 115)} 11 s
+B_pc_tweedie_prem_feature {'BI': (29.525, 45), 'PD': (28.538, 67), 'COMP': (22.122, 18), 'COLL': (49.347, 98)} 13 s
+C_pc_tweedie_prem_offset {'BI_alpha': 0.8, 'BI': (29.144, 9), 'PD_alpha': 0.8, 'PD': (28.454, 19), 'COMP_alpha': 0.4, 'COMP': (21.924, 22), 'COLL_alpha': 0.8, 'COLL': (48.979, 89)} 10 s
+H_pc_tweedie_prem_offset_plus_feature {'BI_alpha': 0.8, 'BI': (29.148, 5), 'PD_alpha': 0.8, 'PD': (28.464, 12), 'COMP_alpha': 0.4, 'COMP': (21.948, 20), 'COLL_alpha': 0.8, 'COLL': (49.014, 61)} 9 s
+D_pc_tweedie_prem_offset_slim_mono {'BI_alpha': 0.8, 'BI': (29.138, 3), 'PD_alpha': 0.8, 'PD': (28.416, 48), 'COMP_alpha': 0.4, 'COMP': (21.739, 41), 'COLL_alpha': 0.8, 'COLL': (49.268, 34)} 10 s
+E_pc_tweedie_base_slim_mono {'BI': (29.747, 46), 'PD': (28.581, 94), 'COMP': (21.84, 43), 'COLL': (49.861, 107)} 14 s
+F_pc_freqsev_prem_offset {'BI_alpha': 0.8, 'BI': (0.0235, 1, 163), 'PD_alpha': 0.8, 'PD': (0.087, 111, 120), 'COMP_alpha': 0.4, 'COMP': (0.0461, 793, 60), 'COLL_alpha': 0.8, 'COLL': (0.1424, 246, 95)} 18 s
+G_pc_freqsev_base {'BI': (0.0237, 260, 163), 'PD': (0.0874, 317, 120), 'COMP': (0.0461, 760, 60), 'COLL': (0.1427, 399, 95)} 32 s
+                                       row_tweedie_dev  row_gini  policy_gini  AE_total  n_policies  policy_gini_ci_lo  policy_gini_ci_hi  gini_diff_vs_incumbent  P(better than incumbent)  P(better than A)
+A_pc_tweedie                                   58.8934    0.1153       0.1212    1.1494      9483.0             0.0450             0.1988                 -0.0466                    0.1767            0.0000
+B_pc_tweedie_prem_feature                      58.1069    0.1728       0.1599    1.0440      9483.0             0.0749             0.2373                 -0.0070                    0.4400            0.9733
+C_pc_tweedie_prem_offset                       57.8482    0.2416       0.1859    0.9063      9483.0             0.1122             0.2702                  0.0208                    0.9533            0.9367
+H_pc_tweedie_prem_offset_plus_feature          57.8643    0.2425       0.1801    0.9057      9483.0             0.1036             0.2678                  0.0153                    0.9200            0.9100
+D_pc_tweedie_prem_offset_slim_mono             57.8293    0.2385       0.1729    0.8871      9483.0             0.0962             0.2647                  0.0078                    0.7800            0.9067
+E_pc_tweedie_base_slim_mono                    58.5962    0.1423       0.1156    1.1049      9483.0             0.0343             0.1918                 -0.0517                    0.1367            0.3800
+F_pc_freqsev_prem_offset                       57.7896    0.2441       0.1831    0.9434      9483.0             0.1068             0.2679                  0.0169                    0.9300            0.9300
+G_pc_freqsev_base                              58.7130    0.1502       0.1112    1.1745      9483.0             0.0333             0.1884                 -0.0573                    0.1133            0.2900
+0_incumbent_premium                            59.0712    0.2095       0.1647    0.6452      9483.0             0.0832             0.2624                  0.0000                    0.0000            0.8233
+                                          BI     PD   COMP   COLL
+0_incumbent_premium                    0.149  0.235  0.383  0.021
+A_pc_tweedie                           0.089  0.179 -0.068 -0.076
+B_pc_tweedie_prem_feature              0.135  0.214  0.185 -0.003
+C_pc_tweedie_prem_offset               0.165  0.246  0.393 -0.050
+H_pc_tweedie_prem_offset_plus_feature  0.155  0.244  0.406 -0.064
+D_pc_tweedie_prem_offset_slim_mono     0.150  0.249  0.209  0.010
+E_pc_tweedie_base_slim_mono            0.081  0.173 -0.278 -0.042
+F_pc_freqsev_prem_offset               0.148  0.241 -0.005 -0.034
+G_pc_freqsev_base                      0.076  0.172 -0.213 -0.128
+best by policy gini: C_pc_tweedie_prem_offset
+      pol  pred_lc  act_lc    AE  actual_LR
+dec                                        
+0     522   178.55  148.70  0.83       0.66
+1     643   218.44  249.18  1.14       0.88
+2     762   246.55  198.46  0.80       0.61
+3     856   271.28  237.73  0.88       0.65
+4     986   297.71  375.89  1.26       0.93
+5     952   324.71  228.55  0.70       0.51
+6    1069   356.07  369.08  1.04       0.75
+7    1125   400.78  401.90  1.00       0.72
+8    1185   466.81  420.64  0.90       0.63
+9    1383   662.15  472.28  0.71       0.46

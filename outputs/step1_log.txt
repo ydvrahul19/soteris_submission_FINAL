@@ -1,0 +1,27 @@
+rows 366536 policies 27046 vehicles 45397
+row_id unique: True
+vehicle->policy unique: True
+negative incurred rows: 4 | ultimate>0 & incurred<=0: 0 | incurred>0 & ultimate==0: 0
+earned_premium == written_premium_per_year*exposure (max rel err): 0.00010429313679582997
+risk score parse failures (non-null string, unparsed): 0
+risk score components missing %: {'iso_s1': 0.001, 'iso_s2': 0.001, 'iso_s3': 0.262, 'iso_s4': 0.262}
+iso_s1 {'min': 0.0, '50%': 19.0, 'max': 98.0}
+iso_s2 {'min': 0.0, '50%': 18.0, 'max': 98.0}
+iso_s3 {'min': 240.0, '50%': 300.0, 'max': 335.0}
+iso_s4 {'min': 440.0, '50%': 500.0, 'max': 560.0}
+risk score string constant within vehicle? 1.09 (avg distinct per vehicle)
+share of consecutive slices where age gap ~ prior exposure (|diff|<=3d): 0.6198627147128795
+vehicle-coverage chains with a big age jump (>1yr beyond exposure => driver change on same vehicle_id): 84
+slice_end distribution (policy max): {0.0: datetime.date(2021, 2, 5), 0.5: datetime.date(2024, 3, 1), 0.9: datetime.date(2025, 6, 24), 0.99: datetime.date(2025, 7, 2), 1.0: datetime.date(2025, 7, 3)}
+Approx valuation date (99th pct of slice_end): 2025-07-02
+claim-bearing rows: 4769 (1.30%); LDF overall median 1.025
+claims with LDF>10: 0
+top 1% of claim rows share of total ultimate: 0.07156464127456358
+policies with zero ultimate: 0.8837166309250906 | policy-level LC per expo-year quantiles: {0.5: 0.0, 0.9: 2.0, 0.99: 10367.0}
+mean premium change into next slice | claim in this slice: 0.0587191908471585 | no claim: 0.02976334757682636
+premium change in slice AFTER no-claim vs AFTER claim, median: 0.0 0.0
+vehicle_count: avg # distinct values within a vehicle chain = 1.25
+excess_driver_count: avg # distinct values within a vehicle chain = 1.09
+producer_code: avg # distinct values within a vehicle chain = 1.83
+vehicle_age: avg # distinct values within a vehicle chain = 1.6
+driver_license_status: avg # distinct values within a vehicle chain = 1.02

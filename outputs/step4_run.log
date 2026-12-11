@@ -1,0 +1,29 @@
+incumbent_premium {'row_tweedie_dev': 59.071, 'row_gini': 0.209, 'policy_gini': 0.165, 'AE_total': 0.645, 'n_policies': 9483, 'gini_BI': 0.149, 'gini_PD': 0.235, 'gini_COMP': 0.383, 'gini_COLL': 0.021}
+C_all_trees_raw {'row_tweedie_dev': 57.839, 'row_gini': 0.243, 'policy_gini': 0.183, 'AE_total': 0.906, 'n_policies': 9483, 'gini_BI': 0.165, 'gini_PD': 0.246, 'gini_COMP': 0.396, 'gini_COLL': -0.054}
+C1_trees_BI_PD_fallback_COMP_COLL_raw {'row_tweedie_dev': 57.859, 'row_gini': 0.242, 'policy_gini': 0.18, 'AE_total': 0.913, 'n_policies': 9483, 'gini_BI': 0.165, 'gini_PD': 0.246, 'gini_COMP': 0.3, 'gini_COLL': 0.016}
+C2_+scalar_all_train {'row_tweedie_dev': 57.803, 'row_gini': 0.247, 'policy_gini': 0.179, 'AE_total': 0.915, 'n_policies': 9483, 'gini_BI': 0.165, 'gini_PD': 0.246, 'gini_COMP': 0.3, 'gini_COLL': 0.017}
+C3_+scalar_last12m_of_train {'row_tweedie_dev': 57.831, 'row_gini': 0.248, 'policy_gini': 0.18, 'AE_total': 0.95, 'n_policies': 9483, 'gini_BI': 0.165, 'gini_PD': 0.246, 'gini_COMP': 0.3, 'gini_COLL': 0.016}
+C4_+scalar_last12m+cap_p99 {'row_tweedie_dev': 57.81, 'row_gini': 0.247, 'policy_gini': 0.179, 'AE_total': 0.953, 'n_policies': 9483, 'gini_BI': 0.165, 'gini_PD': 0.245, 'gini_COMP': 0.218, 'gini_COLL': 0.017}
+C5_+scalar_last12m+cap_p995 {'row_tweedie_dev': 57.818, 'row_gini': 0.247, 'policy_gini': 0.18, 'AE_total': 0.952, 'n_policies': 9483, 'gini_BI': 0.165, 'gini_PD': 0.246, 'gini_COMP': 0.251, 'gini_COLL': 0.016}
+N_noprem_backup {'row_tweedie_dev': 58.46, 'row_gini': 0.149, 'policy_gini': 0.127, 'AE_total': 1.131, 'n_policies': 9483, 'gini_BI': 0.088, 'gini_PD': 0.179, 'gini_COMP': -0.037, 'gini_COLL': -0.183}
+                                       row_tweedie_dev  row_gini  policy_gini  AE_total  n_policies  gini_BI  gini_PD  gini_COMP  gini_COLL
+incumbent_premium                               59.071     0.209        0.165     0.645      9483.0    0.149    0.235      0.383      0.021
+C_all_trees_raw                                 57.839     0.243        0.183     0.906      9483.0    0.165    0.246      0.396     -0.054
+C1_trees_BI_PD_fallback_COMP_COLL_raw           57.859     0.242        0.180     0.913      9483.0    0.165    0.246      0.300      0.016
+C2_+scalar_all_train                            57.803     0.247        0.179     0.915      9483.0    0.165    0.246      0.300      0.017
+C3_+scalar_last12m_of_train                     57.831     0.248        0.180     0.950      9483.0    0.165    0.246      0.300      0.016
+C4_+scalar_last12m+cap_p99                      57.810     0.247        0.179     0.953      9483.0    0.165    0.245      0.218      0.017
+C5_+scalar_last12m+cap_p995                     57.818     0.247        0.180     0.952      9483.0    0.165    0.246      0.251      0.016
+N_noprem_backup                                 58.460     0.149        0.127     1.131      9483.0    0.088    0.179     -0.037     -0.183
+C3_+scalar_last12m_of_train
+dec           0       1       2       3       4       5        6        7        8        9
+pol      524.00  653.00  789.00  838.00  952.00  959.00  1032.00  1132.00  1179.00  1425.00
+pred_lc  171.76  209.97  237.39  261.15  285.42  311.70   340.82   381.49   442.69   623.53
+act_lc   176.12  197.11  189.81  297.83  373.58  243.15   356.18   391.39   435.82   441.57
+AE         1.03    0.94    0.80    1.14    1.31    0.78     1.05     1.03     0.98     0.71
+C4_+scalar_last12m+cap_p99
+dec           0       1       2       3       4       5        6        7        8        9
+pol      525.00  652.00  789.00  830.00  955.00  957.00  1034.00  1130.00  1170.00  1441.00
+pred_lc  173.19  211.64  239.23  263.10  287.49  313.93   343.23   383.82   444.52   594.03
+act_lc   191.26  181.97  189.81  298.08  373.25  242.86   357.48   392.09   410.28   465.26
+AE         1.10    0.86    0.79    1.13    1.30    0.77     1.04     1.02     0.92     0.78

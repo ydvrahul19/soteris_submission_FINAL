@@ -1,0 +1,27 @@
+field,decision,reason
+row_id,KEY ONLY,Output key for scoring file
+policy_id,KEY ONLY,Grouping key for CV folds (no policy in both train and valid) and policy-level aggregation; never a feature
+vehicle_id,KEY ONLY,Grouping key; slice chains per vehicle; never a feature
+policy_start_date,SPLIT + DERIVED,Use to build the temporal split and calendar-trend checks; not used as a raw feature (would not extrapolate to the later-period holdout)
+producer_code,USE (carefully),Known at quote; 1660 levels and it changes within a vehicle chain; use credibility-weighted / out-of-fold encoding or the agency prefix; ablate
+vehicle_count,USE,Quote-time; 1.8% missing; can cross-check against vehicles actually present on the policy
+excess_driver_count,USE,Quote-time household driver info
+vehicle_make,USE,Quote-time; 9% missing -> explicit missing level
+vehicle_model,USE (grouped),775 levels; group rare levels
+vehicle_age,USE,Quote-time; 0.1% missing
+vehicle_cost_new,USE (weak),89% missing and outliers (min 13.9 max 243000); keep with missing flag and winsorise
+vehicle_risk_scores,USE (parsed),String vISO:s1:s2:s3:s4; ; parsed into 4 numerics; s3/s4 structurally missing 26%
+driver_age,USE (convert),Stored in DAYS -> years = /365.25; range 18-97 yrs
+driver_marital,USE,1.8% missing; rare levels collapsed
+driver_months_licensed,USE,Quote-time
+driver_license_status,USE WITH ABLATION,invalid/suspended and especially MISSING show elevated loss cost; confirm it is not populated post-loss
+zipcode_population_density,USE,18% missing; log transform
+coverage_name,USE,BI/PD/COMP/COLL differ ~5x in loss cost; model per coverage or as feature
+coverage_deductible,USE,Structurally populated only for COMP/COLL
+coverage_limit_1,USE,Populated for BI/PD (per-person); missing for COMP/COLL structurally
+coverage_limit_2,USE,BI/PD per-accident limit; structurally missing otherwise
+written_premium_per_year,USE AS VARIANT,Quote-time but is the incumbent rating-plan output and moves ~+6% after a claim slice vs +3% otherwise; train with and without
+earned_exposure_years,WEIGHT ONLY,Outcome of earning; use as sample weight / to annualise target; NOT a feature
+earned_premium,EXCLUDE,= written premium x exposure (leak of exposure); use only for loss-ratio evaluation
+incurred_loss,EXCLUDE,Leakage: component of the target
+ultimate_loss,TARGET,Annual loss cost = ultimate_loss / earned_exposure_years
