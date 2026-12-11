@@ -39,6 +39,3 @@ Decile lift (LightGBM, no premium): predicted loss cost 157 (lowest decile) -> 4
 
 ## Next step (3) – proposed
 Per-coverage frequency x severity models (capped severity), use premium as an offset / ratio feature rather than a raw feature, drop or smooth `vehicle_model`/`producer` via out-of-fold target encoding, monotone constraints on age/licence months, paired bootstrap tests between models, then calibration and the reusable scoring script.
-
-## AI-use log
-Claude wrote the code. Issues found by checking output rather than accepting it: (a) LightGBM's init_score disables boost-from-average, which made the first model under-predict by ~60%; fixed with a per-coverage base rate; (b) the first Tweedie deviance was dominated by tiny-exposure rows, so I redefined it on loss amounts; (c) the first GLM did not converge.
