@@ -33,6 +33,3 @@ Gini by coverage for the chosen setup: BI 0.165, PD 0.246, COMP 0.25, COLL 0.016
 3. **Everything depends on the incumbent premium.** If the holdout premium is on a different rate level or from a different rating plan, the offset and calibration are wrong; the no-premium backup is weaker.
 4. **Dates are reconstructed**, not given (slice start from cumulative exposure; valuation date estimated), and the 6-month maturity cut is a judgement. There is no pure-IBNR in the target, so recent periods look better than they are.
 5. COMP/COLL have little data (~20-30 claims per validation sample).
-
-## AI-use log (additions)
-Claude wrote the code. I checked the scoring contract with tests rather than trusting it, and rejected two things it suggested: keeping COLL trees (negative validation Gini) and calibrating on validation data (would leak).
